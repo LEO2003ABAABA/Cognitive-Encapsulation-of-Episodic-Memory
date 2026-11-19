@@ -1,0 +1,2 @@
+Dependent_Variable,Factor,F_Value,P_Value,df_between,df_within,Eta_Squared,CI_95_Lower,CI_95_Upper,Significant
+Memorability_Score,Group,1.335,0.2567,5,90,0.069,0.0,0.1475,No

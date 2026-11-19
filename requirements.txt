@@ -1,0 +1,32 @@
+# Recommended environment: Python 3.9 (notebook metadata: 3.9.23/3.9.24)
+# Core notebook environment
+jupyterlab==4.3.4
+ipykernel==6.29.5
+
+# Numerical analysis and visualization
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+matplotlib==3.9.4
+seaborn==0.13.2
+scikit-learn==1.5.2
+openpyxl==3.1.5
+tqdm==4.67.1
+
+# Text embeddings used by Experiments 2 and 3
+torch==2.5.1
+transformers==4.46.3
+sentence-transformers==3.3.1
+
+# fMRI and event-segmentation analyses used by Experiment 4
+nibabel==5.3.2
+nilearn==0.10.4
+mne==1.8.0
+brainiak==0.12
+
+# LLM/API experiments used by Experiment 5
+zai-sdk==0.2.3
+pydantic==2.10.6
+xopen==2.0.2
+requests==2.32.3
+ollama==0.6.3
