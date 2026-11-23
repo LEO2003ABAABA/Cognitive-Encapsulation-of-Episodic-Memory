@@ -1,7 +1,0 @@
-Comparison,Condition 1,Condition 2,Chi-square Statistic,p-value,Degrees of Freedom,Significance Symbol,Significant (p < 0.05)
-Con1 vs Con2,Uncued/Ungrouped,Uncued/Grouped,186.1745,2.1747e-42,1,***,Yes
-Con1 vs Con3,Uncued/Ungrouped,Cued/Ungrouped,363.2603,5.4912e-81,1,***,Yes
-Con1 vs Con4,Uncued/Ungrouped,Cued/Grouped,240.3698,3.2664e-54,1,***,Yes
-Con2 vs Con3,Uncued/Grouped,Cued/Ungrouped,52.7908,3.7103e-13,1,***,Yes
-Con2 vs Con4,Uncued/Grouped,Cued/Grouped,4.7557,2.9202e-02,1,*,Yes
-Con3 vs Con4,Cued/Ungrouped,Cued/Grouped,27.6730,1.4365e-07,1,***,Yes
