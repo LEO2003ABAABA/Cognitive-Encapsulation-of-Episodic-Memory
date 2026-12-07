@@ -1,7 +1,0 @@
-﻿Comparison,Condition 1,Accuracy 1 (%),Correct 1,Incorrect 1,Total 1,Condition 2,Accuracy 2 (%),Correct 2,Incorrect 2,Total 2,Chi-square Statistic,p-value,Degrees of Freedom,Significance Symbol,Significant (p < 0.05)
-Con1 vs Con2,End_unsignaled (5A),69.60,348,152,500,End_unsignaled (6A),77.00,385,115,500,6.6220,1.0073e-02,1,*,Yes
-Con1 vs Con3,End_unsignaled (5A),69.60,348,152,500,End_signaled (5B),96.60,483,17,500,127.8562,1.2068e-29,1,***,Yes
-Con1 vs Con4,End_unsignaled (5A),69.60,348,152,500,End_signaled (6B),97.80,489,11,500,143.6624,4.2112e-33,1,***,Yes
-Con2 vs Con3,End_unsignaled (6A),77.00,385,115,500,End_signaled (5B),96.60,483,17,500,82.1202,1.2806e-19,1,***,Yes
-Con2 vs Con4,End_unsignaled (6A),77.00,385,115,500,End_signaled (6B),97.80,489,11,500,96.3369,9.6909e-23,1,***,Yes
-Con3 vs Con4,End_signaled (5B),96.60,483,17,500,End_signaled (6B),97.80,489,11,500,0.9186,3.3785e-01,1,ns,No
