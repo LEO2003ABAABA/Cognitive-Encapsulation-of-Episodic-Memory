@@ -1,7 +1,7 @@
 # Boundary anticipation and event memory
 [中文说明](README_zh-CN.md)
 
-This OSF analysis package accompanies five experiments on how cues to an approaching event boundary affect memory for sequential information. Experiments 1–4 cover picture order, narrative recall and human fMRI. Experiment 5 tests retrieval from ordered key–value sequences in language models.
+This analysis package accompanies a study of how advance information about an approaching event ending shapes memory organization. The manuscript reports four behavioral experiments (Experiments 1a, 1b, 2 and 3) and one fMRI experiment (Experiment 4), using picture sequences, text narratives and films.
 
 ## Find an analysis
 
@@ -13,7 +13,7 @@ Notebooks beginning with 01 compare accuracy across positions. Those beginning w
 
 ### [Experiment 2 · Text recall](exp2_context/)
 
-Chinese source stories and recall sentences are scored across 16 sentence positions. Run the numbered notebooks in order to calculate semantic similarity and centrality, compare recall across positions, and examine the relationship between recall and centrality.
+Participants read three stories of 16 sentences each and freely recalled one story. Recall fidelity is assessed by comparing sentence embeddings from the story and recall. The numbered notebooks calculate similarity and semantic centrality, compare recall across positions, and examine their relationship.
 
 ### [Experiment 3 · Video recall](exp3_video/)
 
@@ -41,13 +41,19 @@ This folder contains in-scanner temporal order judgments and extracted ROI time 
 | Directory within `exp4_fmri/` | Analysis and order |
 | --- | --- |
 | `01_behavior/` | `01_1` analyzes temporal order accuracy. `01_2` compares quadratic and logarithmic fits. Lower AICc selects the highlighted curve; the figure separately compares R². In the results CSV, `N` counts fitted position means. |
-| `02_HMM/` | `02_1` fits event-segmentation models. `02_2` and `02_3` visualize individual and group-shared results, respectively. WvsA is within-event minus across-event similarity. |
-| `03_representationstability&generility/` | `03_01` estimates within-participant representational stability. `03_02_pISC.IPYNB` estimates intersubject pattern correlation. |
-| `04_temporalPCA/` | In each ROI subdirectory, follow `04_01` (cross-boundary correlation), `04_02` (temporal PCA) and `04_03` (loading contrast). The functional ROI also includes `04_04` for PC1 interpretation. |
-| `05_ERS/` | In each ROI subdirectory, `05_01` computes encoding–retrieval similarity and `05_02` plots it. `ERS_Effect` is target similarity minus baseline similarity. |
-| `06_geometryrepresentation/` | `06_01` fits event-separation angle (ESA) and ratio (ESR). `06_02` assesses parameter recovery and `06_03` performs permutation testing. |
+| `02_HMM/` | `02_1` applies individual and group-shared leave-one-out event segmentation to hippocampal time series and evaluates k = 2–48 using WvsA. `02_2` and `02_3` visualize the respective results; `resultsummary` summarizes existing results. WvsA is within-state minus across-state similarity. |
+| `03_representationstability&generility/` | `03_01` assesses within-participant similarity across events at corresponding positions and between onsets and offsets. `03_02_pISC.IPYNB` assesses cross-event intersubject pattern correlation within each group. |
+| `04_temporalPCA/` | `04_01` prepares PCA inputs and boundary and condition contrast data; `04_02` plots temporal components, and `04_03` analyzes component-score contrasts. For the functional ROI, `04_04` uses an existing table to examine the association between the PC1 boundary effect and temporal order memory. Corresponding analyses are also provided for hippocampus and PMC. |
+| `05_ERS/` | In each ROI subdirectory, `05_01` compares retrieval activity with encoding patterns for target and remaining items; `05_02` analyzes and plots the trial-level results. `ERS_Effect` is target similarity minus baseline similarity. |
+| `06_geometryrepresentation/` | `06_01` fits representational geometry across the ESA–ESR parameter space; `06_02` performs parameter-recovery simulations; `06_03` compares group fit surfaces using participant-label permutations; `geometrydiagram` draws geometric schematics. |
 
-**ROI data.** The 14 NumPy arrays in [fMRI_data](exp4_fmri/fMRI_data/) are extracted ROI signals. Array axes are participant × time point × voxel. Encoding files (`*_series.npy`) have 288 time points (48 items × 6 TRs). Retrieval files (`*_retrieval.npy`) have 270 (45 trials × 6 TRs). TR is 1 s. These analyses start after image preprocessing and ROI extraction.
+**ROI data.** The 14 NumPy arrays in `exp4_fmri/fMRI_data/` are extracted ROI signals. Array axes are participant × time point × voxel. Encoding files (`*_series.npy`) have 288 time points (48 items × 6 TRs). Retrieval files (`*_retrieval.npy`) have 270 (45 trials × 6 TRs). TR is 1 s. These analyses start after image preprocessing and ROI extraction.
+
+The fMRI data are deposited separately on Zenodo: [10.5281/zenodo.24938458](https://doi.org/10.5281/zenodo.24938458). This DOI is currently reserved for a draft record and will become available after the record is published.
+
+1. Download `fMRI_data.zip` from the published Zenodo record.
+2. Extract it so that the `.npy` files are directly inside `exp4_fmri/fMRI_data/`.
+3. Keep the original filenames and follow the analysis instructions above.
 
 | ROI | Encoding / retrieval filename stem | Voxels |
 | --- | --- | ---: |
